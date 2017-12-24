@@ -1,0 +1,12 @@
+[input]
+format = "Json"
+file = "examples/sample.jsonl"
+csv_headers = []
+
+[query]
+filter = "service=api and latency>5"
+metric_field = "latency"
+
+[output]
+format = "json"
+file = "examples/output.json"
