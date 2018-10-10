@@ -1,0 +1,3 @@
+{"service":"api","latency":12,"status":200}
+{"service":"api","latency":8,"status":200}
+{"service":"worker","latency":20,"status":500}
